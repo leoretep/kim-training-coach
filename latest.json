@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-05T13:09:55.190379",
+    "last_updated": "2026-12-06T13:10:14.165400",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.92"
@@ -145,7 +145,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-03-26",
-    "age_days": 253,
+    "age_days": 254,
     "total_months": 2,
     "history_confidence": "low"
   },
@@ -171,15 +171,15 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 32.53,
-      "atl": 30.92,
-      "tsb": 1.61,
-      "ramp_rate": -0.77,
+      "ctl": 31.77,
+      "atl": 26.8,
+      "tsb": 4.97,
+      "ramp_rate": -0.76,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 96.2,
-      "w_prime": 7186,
+      "eftp": 96.1,
+      "w_prime": 7179,
       "w_prime_kj": 7.2,
       "p_max": 197,
       "vo2max": null,
@@ -368,12 +368,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-08",
-          "end": "2026-12-05"
+          "start": "2026-11-09",
+          "end": "2026-12-06"
         },
         "previous_window": {
-          "start": "2026-10-11",
-          "end": "2026-11-07"
+          "start": "2026-10-12",
+          "end": "2026-11-08"
         },
         "anchors": null,
         "rotation_index": null,
@@ -382,12 +382,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-08",
-          "end": "2026-12-05"
+          "start": "2026-11-09",
+          "end": "2026-12-06"
         },
         "previous_window": {
-          "start": "2026-10-11",
-          "end": "2026-11-07"
+          "start": "2026-10-12",
+          "end": "2026-11-08"
         },
         "anchors": {
           "60s": {
@@ -418,8 +418,8 @@
         "note": "No sustainability data available.",
         "window": {
           "days": 42,
-          "start": "2026-10-25",
-          "end": "2026-12-05"
+          "start": "2026-10-26",
+          "end": "2026-12-06"
         }
       }
     },
@@ -439,7 +439,7 @@
       ],
       "basis": {
         "stream_1": {
-          "ctl_slope": -0.4,
+          "ctl_slope": -0.58,
           "acwr_trend": "rising",
           "hard_day_pattern": 1.5,
           "weeks_available": 5
@@ -480,13 +480,13 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 96.2,
-    "w_prime": 7186,
+    "eftp": 96.1,
+    "w_prime": 7179,
     "w_prime_kj": 7.2,
     "p_max": 197,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-05T13:09:54.760524",
+    "calculation_timestamp": "2026-12-06T13:10:14.164594",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -495,7 +495,7 @@
       "planned_workouts_7d": 0,
       "ftp_history_days": {
         "indoor": 0,
-        "outdoor": 254
+        "outdoor": 255
       }
     }
   },
@@ -682,45 +682,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-11-29",
-      "weight_kg": null,
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": 2446,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-11-30",
       "weight_kg": null,
@@ -918,6 +879,45 @@
     },
     {
       "date": "2026-12-05",
+      "weight_kg": null,
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": 7790,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
+    },
+    {
+      "date": "2026-12-06",
       "weight_kg": null,
       "resting_hr": null,
       "hrv_rmssd": null,
