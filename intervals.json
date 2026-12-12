@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:40:36.801573",
+  "generated_at": "2026-12-12T19:27:15.375190",
   "version": "3.92",
   "scan_hours": 72,
   "retention_days": 8,
@@ -129,99 +129,6 @@
           "avg_hr": 173,
           "max_hr": 173,
           "zone": 4
-        }
-      ]
-    },
-    {
-      "activity_id": "i218124254",
-      "date": "2026-12-03",
-      "type": "Run",
-      "name": "Evening Laufen",
-      "interval_summary": [
-        "8x 6m32s 159bpm",
-        "1x 41s 162bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "392s@159bpm89rpm",
-          "duration_secs": 387,
-          "avg_hr": 148,
-          "max_hr": 161,
-          "avg_cadence": 89.77419,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "392s@159bpm89rpm",
-          "duration_secs": 430,
-          "avg_hr": 158,
-          "max_hr": 165,
-          "avg_cadence": 88.06234,
-          "zone": 3
-        },
-        {
-          "type": "WORK",
-          "label": "392s@159bpm89rpm",
-          "duration_secs": 415,
-          "avg_hr": 153,
-          "max_hr": 162,
-          "avg_cadence": 88.31099,
-          "zone": 2
-        },
-        {
-          "type": "WORK",
-          "label": "392s@159bpm89rpm",
-          "duration_secs": 372,
-          "avg_hr": 161,
-          "max_hr": 164,
-          "avg_cadence": 89.610214,
-          "zone": 3
-        },
-        {
-          "type": "WORK",
-          "label": "392s@159bpm89rpm",
-          "duration_secs": 375,
-          "avg_hr": 164,
-          "max_hr": 170,
-          "avg_cadence": 89.79733,
-          "zone": 3
-        },
-        {
-          "type": "WORK",
-          "label": "392s@159bpm89rpm",
-          "duration_secs": 417,
-          "avg_hr": 160,
-          "max_hr": 168,
-          "avg_cadence": 87.9458,
-          "zone": 3
-        },
-        {
-          "type": "WORK",
-          "label": "392s@159bpm89rpm",
-          "duration_secs": 369,
-          "avg_hr": 162,
-          "max_hr": 168,
-          "avg_cadence": 89.650406,
-          "zone": 3
-        },
-        {
-          "type": "WORK",
-          "label": "392s@159bpm89rpm",
-          "duration_secs": 371,
-          "avg_hr": 164,
-          "max_hr": 168,
-          "avg_cadence": 89.474396,
-          "zone": 3
-        },
-        {
-          "type": "WORK",
-          "label": "41s@162bpm90rpm",
-          "duration_secs": 41,
-          "avg_hr": 162,
-          "max_hr": 163,
-          "avg_cadence": 90.15,
-          "zone": 3
         }
       ]
     },
@@ -525,6 +432,133 @@
           "max_hr": 167,
           "avg_cadence": 90.0,
           "zone": 4
+        }
+      ]
+    },
+    {
+      "activity_id": "i221647444",
+      "date": "2026-12-12",
+      "type": "Run",
+      "name": "Morning Laufen",
+      "interval_summary": [
+        "11x 6m12s 166bpm",
+        "1x 4s 166bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 389,
+          "avg_hr": 154,
+          "max_hr": 163,
+          "avg_cadence": 89.204185,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 389,
+          "avg_hr": 162,
+          "max_hr": 168,
+          "avg_cadence": 88.04145,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 375,
+          "avg_hr": 165,
+          "max_hr": 169,
+          "avg_cadence": 88.104,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 372,
+          "avg_hr": 168,
+          "max_hr": 171,
+          "avg_cadence": 88.502686,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 380,
+          "avg_hr": 167,
+          "max_hr": 174,
+          "avg_cadence": 87.70526,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 378,
+          "avg_hr": 167,
+          "max_hr": 172,
+          "avg_cadence": 87.98942,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 362,
+          "avg_hr": 170,
+          "max_hr": 173,
+          "avg_cadence": 88.61878,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 363,
+          "avg_hr": 169,
+          "max_hr": 173,
+          "avg_cadence": 89.126724,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 355,
+          "avg_hr": 170,
+          "max_hr": 175,
+          "avg_cadence": 89.13521,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 367,
+          "avg_hr": 169,
+          "max_hr": 173,
+          "avg_cadence": 89.734634,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "372s@166bpm89rpm",
+          "duration_secs": 362,
+          "avg_hr": 167,
+          "max_hr": 173,
+          "avg_cadence": 89.35359,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "4s@166bpm91rpm",
+          "duration_secs": 4,
+          "avg_hr": 166,
+          "max_hr": 166,
+          "avg_cadence": 91.0,
+          "zone": 3
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 166,
+          "max_hr": 166,
+          "zone": 3
         }
       ]
     }
